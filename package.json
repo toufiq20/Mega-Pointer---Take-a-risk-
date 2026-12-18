@@ -1,8 +1,8 @@
 {
-  "name": "mega-pointer-android",
-  "version": "2.7.0",
+  "name": "mega-pointer",
+  "version": "2.13.0",
   "private": true,
-  "description": "Capacitor wrapper that turns the web version into an Android APK",
+  "description": "Auto Updater",
   "scripts": { "serve": "node serve.js" },
   "dependencies": {
     "@capacitor/android": "^7.0.0",
