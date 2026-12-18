@@ -19,10 +19,10 @@ jobs:
           M=android/app/src/main/AndroidManifest.xml
           sed -i 's#<application#<uses-permission android:name="android.permission.RECORD_AUDIO" />\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />\n    <application#' $M
           sed -i 's#<activity#<activity android:screenOrientation="sensorLandscape"#' $M
-          sed -i 's#<resources>#<resources>\n    <item name="android:windowFullscreen" type="bool">true</item>#' android/app/src/main/res/values/styles.xml || true
       - name: Generate launcher icons
+        continue-on-error: true
         run: |
-          pip install pillow
+          pip install --break-system-packages pillow
           python3 - <<'PY'
           from PIL import Image
           im = Image.open('web/icon-512.png').convert('RGBA')
