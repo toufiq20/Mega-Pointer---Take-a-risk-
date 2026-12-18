@@ -82,3 +82,21 @@ Online play needs an internet connection.
 ## Settings
 
 Click **⚙ Settings** to change the theme, 3D view, animation speed, sound, music and turn timer.
+
+## 💻 System requirements
+
+| | Minimum | Recommended |
+| :--- | :--- | :--- |
+| **OS** | Windows 10 (64-bit) | Windows 10 or 11 (64-bit) |
+| **Processor** | Dual-core 2.0 GHz (Intel Core i3 or AMD equivalent, 2015 or later) | Quad-core 2.5 GHz or faster |
+| **Memory** | 4 GB RAM | 8 GB RAM |
+| **Graphics** | Any DirectX 11 graphics chip with WebGL support (Intel HD 4000 or better) | Dedicated graphics card, or recent integrated graphics (Intel UHD 620 or AMD Radeon Vega) |
+| **Storage** | 500 MB available space | 500 MB available space |
+| **Network** | Broadband connection (needed for online play) | Broadband connection |
+
+### Notes
+
+- Without WebGL support, the game falls back to the flat board.
+- Full 3D and Immersive views run best with a dedicated graphics card.
+- A microphone is optional, for voice chat.
+- On slower PCs, set **Settings → Animations → Off**, or switch the 3D view to **Flat** or **Tilt**.
