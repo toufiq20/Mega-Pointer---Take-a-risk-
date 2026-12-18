@@ -2,6 +2,7 @@
   "name": "mega-pointer",
   "version": "2.13.0",
   "author":"toufiq3930",
+  "main": "main.js",
   "devDependencies": {
     "electron": "^31.0.0",
     "electron-builder": "^26.18.0"
