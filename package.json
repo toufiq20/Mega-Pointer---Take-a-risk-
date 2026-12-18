@@ -1,6 +1,11 @@
 {
   "name": "mega-pointer",
   "version": "2.13.0",
+  "author":"toufiq3930",
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^26.18.0"
+  },
   "private": true,
   "description": "Auto Updater",
   "scripts": { "serve": "node serve.js" },
