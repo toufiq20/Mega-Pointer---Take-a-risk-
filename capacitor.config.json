@@ -1,0 +1,7 @@
+{
+  "appId": "com.megapointer.game",
+  "appName": "Mega Pointer",
+  "webDir": "web",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

@@ -1,0 +1,59 @@
+/* Mobile / touch layer for Mega Pointer. Desktop layout is untouched. */
+html,body{height:100%;overscroll-behavior:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+body{height:100vh;height:100dvh;touch-action:manipulation;user-select:none;-webkit-user-select:none;
+  padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right));
+  padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom))}
+input,textarea{user-select:text;-webkit-user-select:text}
+canvas{touch-action:none}
+dialog{max-width:94vw;max-height:92vh;max-height:92dvh;overflow:auto}
+dialog.turn{min-width:0}
+
+/* No sticky hover effects on touchscreens */
+@media (hover:none){
+  .tile:hover,.card:hover,button:not(:disabled):hover,.power:hover,.chip:hover,.avatar:hover .tok.big,
+  button.rollbtn:not(:disabled):hover,.seat .prev:hover{transform:none!important}
+}
+
+/* Phones and small touch screens */
+@media (max-width:950px),(pointer:coarse) and (max-height:700px){
+  body{padding:6px;padding-left:max(6px,env(safe-area-inset-left));padding-right:max(6px,env(safe-area-inset-right));gap:0}
+  button,select,input{min-height:40px}
+  button.rollbtn,.tile{min-height:0}
+  /* Players/Settings sidebar becomes a slide-in drawer */
+  aside{position:fixed;z-index:60;top:0;right:0;bottom:0;width:min(300px,82vw);padding:10px;
+    padding-top:max(10px,env(safe-area-inset-top));padding-right:max(10px,env(safe-area-inset-right));
+    background:var(--bg);border-left:2px solid var(--hi);box-shadow:-8px 0 30px #000a;
+    transform:translateX(105%);transition:transform .22s ease;-webkit-overflow-scrolling:touch}
+  body.drawer aside{transform:none}
+  #mpDrawerBtn{display:flex}
+  #board{flex:1 1 100%;width:100%}
+  html[data-view=full] #center{height:46%}
+  .sbody{max-height:50vh;max-height:50dvh}
+}
+#mpDrawerBtn{display:none;position:fixed;z-index:70;top:max(8px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right));
+  align-items:center;justify-content:center;width:46px;height:46px;min-height:0;padding:0;margin:0;border-radius:50%;
+  font-size:22px;background:var(--tile);color:var(--ink);border:2px solid var(--hi);box-shadow:0 2px 12px #0008}
+#mpFsBtn{display:none;position:fixed;z-index:70;top:max(8px,env(safe-area-inset-top));right:calc(max(8px,env(safe-area-inset-right)) + 54px);
+  align-items:center;justify-content:center;width:46px;height:46px;min-height:0;padding:0;margin:0;border-radius:50%;
+  font-size:20px;background:var(--tile);color:var(--ink);border:2px solid var(--line);box-shadow:0 2px 12px #0008}
+@media (max-width:950px),(pointer:coarse) and (max-height:700px){#mpFsBtn{display:flex}}
+body.mp-fs #mpFsBtn,body.mp-standalone #mpFsBtn{display:none}
+
+/* Very short landscape screens (phones): trim the bottom panel */
+@media (max-height:430px){
+  html[data-view=full] #center{height:52%;padding:4px 8px}
+  html[data-view=full] #center h2{font-size:14px;margin:0 0 3px}
+  html[data-view=full] .power .ptext{display:none}
+  dialog.turn{padding:0 14px 12px}
+  .tok.big{width:44px;height:44px;line-height:40px;font-size:22px}
+}
+
+/* Portrait phones: ask for landscape (the board is 16:9) */
+#mpRotate{display:none}
+@media (orientation:portrait) and (max-width:700px){
+  #mpRotate{display:flex;position:fixed;inset:0;z-index:9999;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+    background:var(--bg);color:var(--ink);text-align:center;padding:24px;font-size:18px}
+  #mpRotate .ico{font-size:64px;animation:mpRot 2.2s ease-in-out infinite}
+  #mpRotate button{width:auto;padding:8px 18px;min-height:40px}
+}
+@keyframes mpRot{0%,20%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
