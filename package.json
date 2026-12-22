@@ -1,6 +1,6 @@
 {
   "name": "mega-pointer",
-  "version": "2.13.0",
+  "version": "3.0.0",
   "author":"toufiq3930",
   "main": "main.js",
   "devDependencies": {
