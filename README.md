@@ -12,7 +12,8 @@ Mega Pointer is a board game for Windows for 2 to 4 players. Roll the dice aroun
 
 It is built with Electron and JavaScript.
 
-![Main menu](menu.png)
+<img width="1920" height="1080" alt="03-danger-zone" src="https://github.com/user-attachments/assets/c1aa8b1b-1ff4-4348-9870-ff6562ebf473" />
+
 
 ### Features
 
@@ -25,6 +26,8 @@ It is built with Electron and JavaScript.
 - **Turn timer** that rolls the dice for you when time runs out
 
 ![Loading screen](loading.png)
+<img width="1920" height="1080" alt="06-five-themes" src="https://github.com/user-attachments/assets/2c32d658-7693-4b68-a349-c73ca998571b" />
+
 
 ## How to play
 
@@ -35,7 +38,8 @@ It is built with Electron and JavaScript.
 
 In Sets mode, buying a power-up ends your turn. In Survival you can still roll afterwards, except after a Jetpack flight.
 
-![3D board](board-3d.png)
+<img width="1830" height="824" alt="android_2_setup" src="https://github.com/user-attachments/assets/c8c755c3-45c4-40a4-95f4-908c50dc8cc0" />
+
 
 ### Squares
 
@@ -49,6 +53,9 @@ In Sets mode, buying a power-up ends your turn. In Survival you can still roll a
 | 💣 Bomb | Go back to your start (lose a life in Survival) |
 | ✕ Empty | Nothing happens |
 | ➜ Start | Start and respawn point |
+
+<img width="1920" height="1080" alt="05-bpu-jackpot" src="https://github.com/user-attachments/assets/c888095d-ba84-4b42-9dc6-819bee9f9112" />
+
 
 ### Power-ups
 
@@ -66,7 +73,8 @@ In Sets mode, buying a power-up ends your turn. In Survival you can still roll a
 - **Double risk:** choose a rival. If you take them out first, your cash doubles. If they take you out first, you lose all your cash.
 - **Shooting:** with a bullet, press **Shoot** to hit a player ahead of you on your side of the board.
 
-![Flat board view](board-flat.png)
+<img width="1920" height="1080" alt="04-power-up-shop" src="https://github.com/user-attachments/assets/c5d1fdc2-e28e-45f7-90bb-cd60718b96d5" />
+
 
 ## Playing online
 
